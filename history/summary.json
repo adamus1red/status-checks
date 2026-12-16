@@ -4,15 +4,15 @@
     "url": "https://octal.xyz",
     "icon": "https://icons.duckduckgo.com/ip3/octal.xyz.ico",
     "slug": "octal",
-    "status": "up",
+    "status": "down",
     "uptime": "79.16%",
-    "uptimeDay": "6.48%",
-    "uptimeWeek": "0.93%",
-    "uptimeMonth": "11.81%",
-    "uptimeYear": "0.98%",
-    "time": 88,
-    "timeDay": 459,
-    "timeWeek": 118,
+    "uptimeDay": "47.78%",
+    "uptimeWeek": "6.83%",
+    "uptimeMonth": "13.17%",
+    "uptimeYear": "1.09%",
+    "time": 87,
+    "timeDay": 278,
+    "timeWeek": 115,
     "timeMonth": 81,
     "timeYear": 79,
     "dailyMinutesDown": {
@@ -336,7 +336,6 @@
       "2025-12-19": 1440,
       "2025-12-18": 1440,
       "2025-12-17": 1440,
-      "2025-12-16": 1440,
       "2026-11-05": 1043,
       "2026-11-04": 1440,
       "2026-11-03": 1440,
@@ -380,7 +379,8 @@
       "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
-      "2026-12-09": 1440
+      "2026-12-09": 1440,
+      "2026-12-16": 0
     }
   },
   {
@@ -444,7 +444,7 @@
     "time": 1025,
     "timeDay": 1011,
     "timeWeek": 1013,
-    "timeMonth": 878,
+    "timeMonth": 891,
     "timeYear": 1082,
     "dailyMinutesDown": {
       "2025-12-25": 1239,
@@ -459,7 +459,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/status.spacespacespacetime.dev.ico",
     "slug": "status-page",
     "status": "down",
-    "uptime": "52.94%",
+    "uptime": "52.93%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -470,7 +470,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-15": 1079,
+      "2026-12-16": 234,
+      "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -833,8 +834,7 @@
       "2025-12-20": 1440,
       "2025-12-19": 1440,
       "2025-12-18": 1440,
-      "2025-12-17": 1440,
-      "2025-12-16": 1440
+      "2025-12-17": 1440
     }
   },
   {
@@ -871,7 +871,7 @@
     "time": 141,
     "timeDay": 156,
     "timeWeek": 148,
-    "timeMonth": 141,
+    "timeMonth": 142,
     "timeYear": 141,
     "dailyMinutesDown": {}
   },
@@ -927,7 +927,7 @@
     "time": 6,
     "timeDay": 6,
     "timeWeek": 8,
-    "timeMonth": 9,
+    "timeMonth": 8,
     "timeYear": 6,
     "dailyMinutesDown": {}
   }
