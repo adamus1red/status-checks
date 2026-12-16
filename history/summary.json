@@ -4,15 +4,15 @@
     "url": "https://octal.xyz",
     "icon": "https://icons.duckduckgo.com/ip3/octal.xyz.ico",
     "slug": "octal",
-    "status": "up",
+    "status": "down",
     "uptime": "79.15%",
-    "uptimeDay": "50.91%",
-    "uptimeWeek": "7.27%",
-    "uptimeMonth": "13.27%",
-    "uptimeYear": "1.10%",
+    "uptimeDay": "68.26%",
+    "uptimeWeek": "9.75%",
+    "uptimeMonth": "13.84%",
+    "uptimeYear": "1.15%",
     "time": 87,
-    "timeDay": 215,
-    "timeWeek": 115,
+    "timeDay": 176,
+    "timeWeek": 108,
     "timeMonth": 81,
     "timeYear": 79,
     "dailyMinutesDown": {
@@ -380,7 +380,7 @@
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
-      "2026-12-16": 372
+      "2026-12-16": 373
     }
   },
   {
@@ -470,7 +470,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-16": 651,
+      "2026-12-16": 901,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
